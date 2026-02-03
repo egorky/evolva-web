@@ -1,0 +1,4 @@
+.gradient-bg {
+    background: radial-gradient(circle at top right, rgba(192, 155, 94, 0.1), transparent),
+                radial-gradient(circle at bottom left, rgba(68, 108, 74, 0.1), transparent);
+}
